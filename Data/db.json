@@ -1,0 +1,52 @@
+{
+  "careers": [
+    {
+      "id": "1",
+      "title": "Senior React Developer",
+      "salary": "$50,000",
+      "location": "London, UK"
+    },
+    {
+      "id": "2",
+      "title": "Gym Leader",
+      "salary": "$10,000",
+      "location": "Leed City"
+    },
+    {
+      "id": "3",
+      "title": "Care Giver",
+      "salary": "$20,000",
+      "location": "NewCastle"
+    },
+    {
+      "id": "4",
+      "title": "Data Analyst",
+      "salary": "$50,000",
+      "location": "London, Chelesa"
+    },
+    {
+      "id": "5",
+      "title": "Angular Developer",
+      "salary": "$50,000",
+      "location": "London, Arsenal"
+    },
+    {
+      "id": "7",
+      "title": "Server Engineer",
+      "salary": "$50,000",
+      "location": "Lechester City"
+    },
+    {
+      "id": "8",
+      "title": "Front Engineer",
+      "salary": "$45,000",
+      "location": "Hull City"
+    },
+    {
+      "id": "1eb1",
+      "title": "yhhh",
+      "salary": "hhh",
+      "loaction": "Hull City"
+    }
+  ]
+}
